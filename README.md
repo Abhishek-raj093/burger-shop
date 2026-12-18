@@ -1,21 +1,55 @@
-# 🍔 Burger King Landing Page
+# 🚀 Burger King
 
-A responsive Burger King restaurant landing page built with React 18, Vite, and Tailwind CSS. It combines a bold hero presentation, interactive burger selection, service cards, a featured-product section, app-store promotions, customer testimonials, and a detailed footer in one polished single-page experience.
+<p align="center">
+<img src="public/Hero.png" alt="Burger King screenshot" />
+</p>
 
-The interface uses AOS scroll animations and a React Slick testimonial carousel to add motion and interactivity, while Tailwind CSS provides responsive layouts, reusable theme colors, and mobile-friendly styling across desktop and mobile screens.
+<div align="center">
 
-![Burger King landing page](public/Hero.png)
+  <img src="https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/-CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/-ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+
+</div>
+
+---
+
+## 📖 Overview
+
+> **Burger King** is a modern, responsive restaurant landing page with featured burgers, service cards, app download links, and customer testimonials.
+
+Built with **React 18**, **Vite 5**, and **Tailwind CSS 3**, the application provides a polished food-ordering experience entirely on the client. It uses local burger images and React state without requiring a backend, authentication, or external API.
+
+### 🔍 What You Can Do
+
+| Feature | Details |
+| :--- | :--- |
+| **Featured Burgers** | Browse and switch between highlighted burger images |
+| **Menu Services** | Explore burger, chicken burger, and vegetarian options |
+| **Featured Banner** | Discover an additional highlighted burger collection |
+| **App Downloads** | View Android and iOS download sections |
+| **Testimonials** | Browse customer reviews in an automatic carousel |
+| **Responsive Navigation** | Use the page across desktop and mobile screens |
+
+### 🧭 How It Works
+
+The home page presents a responsive hero section with a selectable burger showcase. Selecting a thumbnail updates the large burger image displayed beside the hero content.
+
+The page also includes a burger services grid, a featured product banner, app-store information, customer testimonials, and a detailed footer. React hooks manage the selected hero image, while AOS adds entrance animations and React Slick supports the testimonial carousel.
 
 ## ✨ Features
 
-- Interactive hero section with selectable burger images
-- Responsive navigation and mobile-friendly layout
-- Burger services cards
-- Featured product banner
-- Android and iOS app-store section
-- Automatic customer testimonial carousel
-- Scroll animations powered by AOS
-- Social and contact links in the footer
+- Browse featured and service burgers
+- Switch highlighted burgers in the hero section
+- View burger service cards
+- Explore an additional featured product section
+- View Android and iOS app download links
+- Browse customer testimonials
+- Enjoy scroll entrance animations
+- Responsive desktop and mobile layout
 
 ## 🛠️ Tech Stack
 
@@ -23,9 +57,11 @@ The interface uses AOS scroll animations and a React Slick testimonial carousel 
 - Vite 5
 - Tailwind CSS 3
 - AOS
-- React Slick
 - React Icons
+- React Slick
+- Slick Carousel
 - React Star Ratings
+- ESLint
 
 ## 🚀 Getting Started
 
@@ -36,35 +72,47 @@ The interface uses AOS scroll animations and a React Slick testimonial carousel 
 
 ### 📦 Installation
 
-1. Clone the repository:
+```bash
+npm install
+```
 
-   ```bash
-   git clone <repository-url>
-   cd burger-shop
-   ```
+### ▶️ Run the Development Server
 
-2. Install dependencies:
+```bash
+npm run dev
+```
 
-   ```bash
-   npm install
-   ```
+Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-3. Start the development server:
+### 🏗️ Build for Production
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run build
+```
 
-4. Open the local URL printed by Vite, usually `http://localhost:5173`.
+The production files are generated in the `dist` directory.
 
-## ▶️ Available Scripts
+### 👀 Preview the Production Build
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Create a production build |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint |
+```bash
+npm run preview
+```
+
+### 🧹 Run Lint Checks
+
+```bash
+npm run lint
+```
+
+## 🔗 Available Sections
+
+| Section | Description |
+| :--- | :--- |
+| `Home` | Displays the featured-burger hero carousel |
+| `About` | Links to the featured product section |
+| `Menu` | Links to the main menu area |
+| `Services` | Shows the burger service cards |
+| `App Downloads` | Displays Android and iOS store sections |
 
 ## 📁 Project Structure
 
@@ -74,7 +122,11 @@ burger-shop/
 │   └── Hero.png
 ├── src/
 │   ├── assets/
-│   │   └── burger/
+│   │   ├── burger/
+│   │   ├── app_store.png
+│   │   ├── play_store.png
+│   │   ├── logo.png
+│   │   └── vector.png
 │   ├── components/
 │   │   ├── AppStore/
 │   │   ├── Banner/
@@ -92,17 +144,10 @@ burger-shop/
 └── vite.config.js
 ```
 
-## 🎨 Customization
+## 📝 Development Notes
 
-- Update colors and fonts in `tailwind.config.js`.
-- Replace burger and brand images in `src/assets/`.
-- Edit section content in the corresponding components under `src/components/`.
-- Update testimonial data in `src/components/Testimonial/Testimonial.jsx`.
-
-## 🏗️ Build for Production
-
-```bash
-npm run build
-```
-
-The optimized output is generated in the `dist/` directory.
+- Burger and navigation data is managed directly in React components.
+- Tailwind CSS provides the reusable primary and secondary theme colors.
+- AOS initializes page entrance animations in `App.jsx`.
+- React Slick and Slick Carousel support the testimonial carousel.
+- Order and app-download interactions are front-end demonstrations; no backend or payment service is currently configured.
