@@ -104,6 +104,17 @@ npm run preview
 npm run lint
 ```
 
+## 🖥️ Local Preview
+
+After starting the development server, open `http://localhost:5173` in a browser. Vite automatically reloads the page whenever source files change.
+
+To preview the production build:
+
+```bash
+npm run build
+npm run preview
+```
+
 ## 🔗 Available Sections
 
 | Section | Description |
@@ -113,6 +124,30 @@ npm run lint
 | `Menu` | Links to the main menu area |
 | `Services` | Shows the burger service cards |
 | `App Downloads` | Displays Android and iOS store sections |
+
+## 🎨 Customization
+
+- Update colors and fonts in `tailwind.config.js`.
+- Replace brand and product images in `src/assets/`.
+- Edit burger content in `src/components/Hero/Hero.jsx`.
+- Update services in `src/components/Services/Services.jsx`.
+- Update testimonials in `src/components/Testimonial/Testimonial.jsx`.
+- Modify footer details and social links in `src/components/Footer/Footer.jsx`.
+
+## 🌐 Browser Support
+
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
+
+## 🗺️ Roadmap
+
+- Add real menu and pricing data
+- Connect the order buttons to a checkout flow
+- Add functional store download links
+- Improve responsive navigation for mobile devices
+- Replace placeholder text and images with production content
 
 ## 📁 Project Structure
 
