@@ -1,10 +1,10 @@
-# Burger King Landing Page
+# 🍔 Burger King Landing Page
 
 A responsive restaurant landing page built with React, Vite, and Tailwind CSS. The page showcases featured burgers, services, app-store links, customer testimonials, and a restaurant footer.
 
 ![Burger King landing page](public/Hero.png)
 
-## Features
+## ✨ Features
 
 - Interactive hero section with selectable burger images
 - Responsive navigation and mobile-friendly layout
@@ -15,7 +15,7 @@ A responsive restaurant landing page built with React, Vite, and Tailwind CSS. T
 - Scroll animations powered by AOS
 - Social and contact links in the footer
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - React 18
 - Vite 5
@@ -25,14 +25,14 @@ A responsive restaurant landing page built with React, Vite, and Tailwind CSS. T
 - React Icons
 - React Star Ratings
 
-## Getting Started
+## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 18 or newer
 - npm
 
-### Installation
+### 📦 Installation
 
 1. Clone the repository:
 
@@ -55,7 +55,7 @@ A responsive restaurant landing page built with React, Vite, and Tailwind CSS. T
 
 4. Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-## Available Scripts
+## ▶️ Available Scripts
 
 | Command | Description |
 | --- | --- |
@@ -64,7 +64,7 @@ A responsive restaurant landing page built with React, Vite, and Tailwind CSS. T
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 burger-shop/
@@ -90,14 +90,14 @@ burger-shop/
 └── vite.config.js
 ```
 
-## Customization
+## 🎨 Customization
 
 - Update colors and fonts in `tailwind.config.js`.
 - Replace burger and brand images in `src/assets/`.
 - Edit section content in the corresponding components under `src/components/`.
 - Update testimonial data in `src/components/Testimonial/Testimonial.jsx`.
 
-## Build for Production
+## 🏗️ Build for Production
 
 ```bash
 npm run build
