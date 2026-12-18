@@ -1,6 +1,8 @@
 # 🍔 Burger King Landing Page
 
-A responsive restaurant landing page built with React, Vite, and Tailwind CSS. The page showcases featured burgers, services, app-store links, customer testimonials, and a restaurant footer.
+A responsive Burger King restaurant landing page built with React 18, Vite, and Tailwind CSS. It combines a bold hero presentation, interactive burger selection, service cards, a featured-product section, app-store promotions, customer testimonials, and a detailed footer in one polished single-page experience.
+
+The interface uses AOS scroll animations and a React Slick testimonial carousel to add motion and interactivity, while Tailwind CSS provides responsive layouts, reusable theme colors, and mobile-friendly styling across desktop and mobile screens.
 
 ![Burger King landing page](public/Hero.png)
 
