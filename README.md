@@ -36,9 +36,24 @@ Built with **React 18**, **Vite 5**, and **Tailwind CSS 3**, the application pro
 
 ### 🧭 How It Works
 
-The home page presents a responsive hero section with a selectable burger showcase. Selecting a thumbnail updates the large burger image displayed beside the hero content.
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>🍔 1. Discover</h3>
+      <p>Explore the bold hero section and choose a featured burger from the interactive image gallery.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🎯 2. Experience</h3>
+      <p>Browse service cards, featured offers, app promotions, and animated customer testimonials.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🛒 3. Take Action</h3>
+      <p>Use the order buttons and navigation links to begin a fast, engaging restaurant journey.</p>
+    </td>
+  </tr>
+</table>
 
-The page also includes a burger services grid, a featured product banner, app-store information, customer testimonials, and a detailed footer. React hooks manage the selected hero image, while AOS adds entrance animations and React Slick supports the testimonial carousel.
+> ⚡ **Built for a smooth experience** — React manages the interactive state, Tailwind CSS creates responsive layouts, AOS delivers polished scroll animations, and React Slick powers the rotating testimonial section.
 
 ## ✨ Features
 
