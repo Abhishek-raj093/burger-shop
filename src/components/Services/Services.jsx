@@ -56,7 +56,10 @@ const Services = () => {
                   />
                 </div>
                 <div className="p-4 text-center">
-                  <h1 className="text-xl font-bold">{service.name}</h1>
+                  <h1 className="text-xl font-bold">
+                    {service.id === 1 ? "🍔 " : service.id === 2 ? "🍗 " : "🥬 "}
+                    {service.name}
+                  </h1>
                   <p className="text-gray-500 group-hover:text-white duration-high text-sm line-clamp-2">
                     {service.description}
                   </p>

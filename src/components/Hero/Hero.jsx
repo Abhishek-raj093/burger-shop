@@ -43,7 +43,7 @@ const Hero = () => {
                   data-aos="zoom-out"
                   className="text-5xl sm:text-6xl lg:text-7xl font-bold"
                 >
-                  Welcome to{" "}
+                  🍔 Welcome to{" "}
                   <span
                     class="bg-clip-text text-transparent bg-gradient-to-b from-primary to-secondary drop-shadow-[4px_4px_0_rgba(255, 255, 255,1)] "
                     style={{

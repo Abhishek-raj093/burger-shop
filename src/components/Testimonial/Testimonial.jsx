@@ -64,7 +64,7 @@ const Testimonial = () => {
                       alt=""
                     />
                     <p className="text-gray-500 text-sm">{data.testimonial}</p>
-                    <h1 className="text-xl font-bold">{data.name}</h1>
+                    <h1 className="text-xl font-bold">👤 {data.name}</h1>
                   </div>
                 </div>
               ))}

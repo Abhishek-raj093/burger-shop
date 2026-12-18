@@ -17,7 +17,7 @@ const Footer = () => {
           <div className=" py-8 px-4 ">
             <h1 className="sm:text-3xl text-xl font-bold sm:text-left text-justify mb-3 flex items-center gap-3">
               <img src={footerLogo} alt="Logo" className="w-16" />
-              Burger King
+              🍔 Burger King
             </h1>
             <p className="">
               Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet
@@ -50,7 +50,7 @@ const Footer = () => {
             <div className="">
               <div className="py-8 px-4 ">
                 <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Important Links
+                  🔗 Important Links
                 </h1>
                 <ul className={`flex flex-col gap-3`}>
                   <li className="cursor-pointer">Home</li>
@@ -63,7 +63,7 @@ const Footer = () => {
             <div className="">
               <div className="py-8 px-4 ">
                 <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Links
+                  🔗 Links
                 </h1>
                 <ul className="flex flex-col gap-3">
                   <li className="cursor-pointer">Home</li>
@@ -76,7 +76,7 @@ const Footer = () => {
             <div className="">
               <div className="py-8 px-4 ">
                 <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Links
+                  🔗 Links
                 </h1>
                 <ul className="flex flex-col gap-3">
                   <li className="cursor-pointer">Home</li>

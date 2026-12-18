@@ -15,7 +15,7 @@ const HeaderTitle = ({ title, subtitle, description }) => {
           data-aos-delay="200"
           className="text-3xl font-bold"
         >
-          {title}
+          ✨ {title}
         </h1>
         <p
           data-aos="fade-up"

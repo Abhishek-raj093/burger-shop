@@ -25,7 +25,7 @@ const Banner = () => {
                   data-aos="fade-up"
                   className="text-3xl sm:text-4xl font-bold"
                 >
-                  Lorem, ipsum dolor.
+                  ⭐ Lorem, ipsum dolor.
                 </h1>
                 <p
                   data-aos="fade-up"
