@@ -53,15 +53,15 @@ The page also includes a burger services grid, a featured product banner, app-st
 
 ## 🛠️ Tech Stack
 
-- React 18
-- Vite 5
-- Tailwind CSS 3
-- AOS
-- React Icons
-- React Slick
-- Slick Carousel
-- React Star Ratings
-- ESLint
+- ⚛️ React 18
+- ⚡ Vite 5
+- 🎨 Tailwind CSS 3
+- ✨ AOS
+- 🎯 React Icons
+- 🎞️ React Slick
+- 🖼️ Slick Carousel
+- ⭐ React Star Ratings
+- 🧹 ESLint
 
 ## 🚀 Getting Started
 
