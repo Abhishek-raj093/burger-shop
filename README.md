@@ -204,8 +204,19 @@ burger-shop/
 
 ## 📝 Development Notes
 
-- Burger and navigation data is managed directly in React components.
-- Tailwind CSS provides the reusable primary and secondary theme colors.
-- AOS initializes page entrance animations in `App.jsx`.
-- React Slick and Slick Carousel support the testimonial carousel.
-- Order and app-download interactions are front-end demonstrations; no backend or payment service is currently configured.
+> A lightweight, component-driven storefront built to stay simple, responsive, and easy to extend.
+
+| Area | Implementation |
+| :--- | :--- |
+| 🍔 **Content** | Burger, navigation, and testimonial data live directly inside reusable React components |
+| 🎨 **Design System** | Tailwind CSS defines responsive layouts plus the reusable primary and secondary theme colors |
+| ✨ **Animations** | AOS initializes scroll and entrance effects from `App.jsx` |
+| 🎠 **Carousel** | React Slick and Slick Carousel power the testimonial experience |
+| 🧩 **Architecture** | Each landing-page section is separated into a dedicated component |
+| 🔌 **Integration** | Order and app-download interactions are front-end demonstrations; no backend or payment service is configured |
+
+<div align="center">
+
+**Fast ⚡ • Modular 🧩 • Responsive 📱 • Easy to customize 🎨**
+
+</div>
