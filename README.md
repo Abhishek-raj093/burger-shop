@@ -158,11 +158,19 @@ npm run preview
 
 ## 🗺️ Roadmap
 
-- Add real menu and pricing data
-- Connect the order buttons to a checkout flow
-- Add functional store download links
-- Improve responsive navigation for mobile devices
-- Replace placeholder text and images with production content
+| Status | Planned Enhancement |
+| :---: | :--- |
+| 🟢 | Add real menu items, categories, and pricing |
+| 🟢 | Connect order buttons to a complete checkout flow |
+| 🟡 | Add functional App Store and Google Play links |
+| 🟡 | Improve mobile navigation and menu interactions |
+| 🔵 | Replace placeholder content with production-ready copy and media |
+
+<div align="center">
+
+**🟢 Ready to build • 🟡 In exploration • 🔵 Planned for the future**
+
+</div>
 
 ## 📁 Project Structure
 
